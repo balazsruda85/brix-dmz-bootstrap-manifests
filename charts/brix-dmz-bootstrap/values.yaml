@@ -1,0 +1,6 @@
+# Az alchartok alapértékeinek felülírása
+base: {}
+istiod: {}
+traefik:
+  ingressClass:
+    isDefaultClass: false

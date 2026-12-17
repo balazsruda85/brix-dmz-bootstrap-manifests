@@ -1,0 +1,12 @@
+dependencies:
+- name: base
+  repository: https://blob.istio.io/istio-release/charts
+  version: 1.32.1
+- name: istiod
+  repository: https://blob.istio.io/istio-release/charts
+  version: 1.32.1
+- name: traefik
+  repository: https://traefik.github.io/charts
+  version: 43.2.0
+digest: sha256:8daba91575c60a3ed79bc9277f519d519f3b1a1c4a04ac517bb02b97dac8ad13
+generated: "2026-12-17T15:56:04.084569619+01:00"

@@ -1,0 +1,4 @@
+A vezérlők állapotának ellenőrzése
+
+  kubectl -n {{ .Release.Namespace }} rollout status deployment/istiod
+  kubectl -n {{ .Release.Namespace }} get deployments -l app.kubernetes.io/name=traefik
