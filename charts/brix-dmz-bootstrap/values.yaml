@@ -1,6 +1,10 @@
-# Az alchartok alapértékeinek felülírása
+namespaces:
+  - istio-system
+  - traefik
+
 base: {}
+
 istiod: {}
+
 traefik:
-  ingressClass:
-    isDefaultClass: false
+  namespaceOverride: traefik
