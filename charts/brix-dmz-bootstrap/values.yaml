@@ -9,12 +9,10 @@ istiod: {}
 traefik:
   namespaceOverride: traefik
 
-  logs:
-    general:
-      level: INFO
-    access:
-      enabled: true
-      format: json
+  additionalArguments:
+    - "--accesslog=true"
+    - "--accesslog.format=json"
+    - "--log.level=INFO"
 
   service:
     spec:
