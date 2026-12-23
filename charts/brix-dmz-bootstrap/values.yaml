@@ -9,6 +9,13 @@ istiod: {}
 traefik:
   namespaceOverride: traefik
 
+  logs:
+    general:
+      level: INFO
+    access:
+      enabled: true
+      format: json
+
   service:
     spec:
       type: NodePort
