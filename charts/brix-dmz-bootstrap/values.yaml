@@ -8,8 +8,13 @@ istiod: {}
 
 traefik:
   namespaceOverride: traefik
+
   service:
-    type: NodePort
+    spec:
+      type: NodePort
+
   ports:
     web:
-      nodePort: 80
+      nodePort: 30080
+    websecure:
+      nodePort: 30443
